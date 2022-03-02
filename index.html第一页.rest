@@ -4,14 +4,15 @@
 ### [点击这里看效果（网站页面）](https://minecraftjavanet.github.io/index.html)
 
 ### 前两行：
-<!DOCTYPE HTML>
+###<!DOCTYPE HTML>
 
-<html>
+###<html>
 
 这两行是HTML里面开头必须加的。
 
 ### 第三行
-<body background="pic/background.png">
+
+###<body background="pic/background.png">
 
 这一行本来是<body>，但是我需要背景。所以，我加上了后边的代码。
 
